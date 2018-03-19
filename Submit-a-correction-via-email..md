@@ -1,5 +1,3 @@
-Found a typographical error?
-
 **If you are unfamiliar with GitHub, you may submit a proposed correction [via email](mailto:perseus_webmaster@tufts.edu).**
 
 Please include: 
