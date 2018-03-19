@@ -18,7 +18,7 @@ _Note, significant changes to an edition may call for a change to the file name.
      c. Look for your build and click on the Build number. This will take you to a Travis CI page with further Hook testing information.  
      d. Look for your file name in the logs and see if it is passing.
 7. Create a Pull Request for your issue when are you done with your edits and all tests are passing.  
-    This can be done via the GitHub GUI, command line, or other software. In most cases, the [repo home page](https://github.com/PerseusDL/canonical-greekLit) is going to show you the most recent changes to your branches (Your recently pushed branches.) and have a `Compare and Pull Request` option at the top of the page that will open this option for you.  
+    This can be done via the GitHub GUI, command line, or other software. In most cases, the [repo home page](https://github.com/PerseusDL/canonical-greekLit) will show you the most recent changes to your branches (Your recently pushed branches.) and have a `Compare and Pull Request` option at the top of the page that will open this option for you.  
 8. On the Pull Request page, in the body of the Pull Request message say you are fixing the issue you created:  
      `(tlg0012.tlg001) missing line numbers`   
      `fix #425`  
