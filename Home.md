@@ -22,4 +22,4 @@ Many secondary source materials, such as reference works may be found in [canoni
 [Information on the larger lexica](https://github.com/PerseusDL/lexica/wiki) is also available.
 
 **Further questions?**
-Please do not hesitate to contact us via email or by opening an issue.
+Please do not hesitate to [contact us](https://github.com/PerseusDL/canonical-greekLit/wiki/Contact-us!) via email or by opening an issue.
