@@ -1,6 +1,7 @@
 **Making minor corrections to existing works.**  
 _Note, significant changes to an edition may call for a change to the file name. Please ask if you are unsure if you should be creating a new edition._
 
+0. Search open issues for your work. There may be work in progress related to your correction.
 1. Create an issue in the repo using a descriptive name:  
     `(file name) description`  
     e.g.  
