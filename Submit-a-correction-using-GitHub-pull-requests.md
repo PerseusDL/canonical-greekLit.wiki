@@ -10,9 +10,9 @@ _Note, significant changes to an edition may call for a change to the file name.
 4. Create a branch from Master.  
     e.g. `tlg0012.tlg001` or `tlg0012.tlg001_edits`
 5. Make local corrections to the file on this new branch.  
+ _Note for step 6: Not all users will have check in permissions. If you do not have check in permissions, simply skip to step 7._
 6. When checking in your edits, include the branch name and number of the issue created in step 1.  
     e.g. `(tlg0012.tlg001) added missing line number 3.21 #425`  
-   _Note: not all users will have check in permissions. In many cases, multiple check ins are not necessary. If this is true in your case, skip to step 7._
 7. View Hook tests for your check ins to confirm that all tests are passing.  
      a. Go to repo page https://github.com/PerseusDL/canonical-greekLit  
      b. Click on "coverage" at bottom of the page to go here http://ci.perseids.org/repo/PerseusDL/canonical-greekLit  
