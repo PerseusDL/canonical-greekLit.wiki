@@ -1,6 +1,6 @@
-**If you are unfamiliar with GitHub, you may submit a proposed correction [via email](mailto:perseus_webmaster@tufts.edu).**
+**If you are unfamiliar with GitHub, feel free to submit a proposed correction [via email](mailto:perseus_webmaster@tufts.edu).**
 
-Please include: 
+When submitting a correction, please include: 
 * A link to the section of the work where the error may be found (when appropriate). If the error persists throughout a work, a link to the start of the work is fine. Be as precise as possible. A word-level link, for instance, is ideal if the error is found in a single word.
 * A brief description of the error. ("X is misspelled"; "Y should be X"; "Z is accented incorrectly"). 
 * If you found a source edition online (such as a pdf of the original print edition), feel free to link to this in support of your report.
