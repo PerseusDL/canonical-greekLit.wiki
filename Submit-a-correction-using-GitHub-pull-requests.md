@@ -2,7 +2,7 @@
 _Note, significant changes to an edition may call for a change to the file name. Please ask if you are unsure if you should be creating a new edition._
 
 1. Search open issues for your work. There may be work in progress related to your correction.
-2. Create an issue in the repo using a descriptive name:  
+2. If an existing issue has not been found, create an issue in the repo using a descriptive name:  
     `(file name) description`  
     e.g.  
      `(tlg0012.tlg001.perseus-grc2.xml) missing line numbers`  
