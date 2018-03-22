@@ -3,9 +3,9 @@ Here you will find information about this repository including how to report err
 **Please consult the sidebar for information on how to**:
 
 * [Contact us](https://github.com/PerseusDL/canonical-greekLit/wiki/Contact-us!) with general questions or concerns.
-* [Submit a correction by opening an issue in GitHub.](https://github.com/PerseusDL/canonical-greekLit/wiki/Submit-a-correction-by-opening-an-issue-in-GitHub).
-* [Submit a correction using GitHub pull requests](https://github.com/PerseusDL/canonical-greekLit/wiki/Submit-a-correction-using-GitHub-pull-requests).
-* [Submit a correction via email](https://github.com/PerseusDL/canonical-greekLit/wiki/Submit-a-correction-via-email).
+* [Submit a correction by opening an issue in GitHub.](https://github.com/PerseusDL/canonical-greekLit/wiki/Submit-a-correction-by-opening-an-issue-in-GitHub)
+* [Submit a correction using GitHub pull requests.](https://github.com/PerseusDL/canonical-greekLit/wiki/Submit-a-correction-using-GitHub-pull-requests)
+* [Submit a correction via email.](https://github.com/PerseusDL/canonical-greekLit/wiki/Submit-a-correction-via-email)
 
 **How does this content differ from what is found at http://www.perseus.tufts.edu?**
 
