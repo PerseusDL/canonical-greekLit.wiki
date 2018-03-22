@@ -2,6 +2,7 @@ Here you will find information about this repository including how to report err
 
 **Please consult the sidebar for information on how to**:
 
+* Contact us with general questions or concerns.
 * Submit a correction by opening an issue in GitHub.
 * Submit a correction using GitHub pull requests.
 * Submit a correction via email.
