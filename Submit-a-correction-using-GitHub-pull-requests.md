@@ -1,6 +1,20 @@
 **Making minor corrections to existing works.**  
 _Note, significant changes to an edition may call for a change to the file name. Please ask if you are unsure if you should be creating a new edition._
 
+**Concise Version**  
+1. For many texts, it is now possible to perform forking, branching, and pull requests via the GitHub web interface. 
+2. For example, if you want to make minor edits, just browse to the text in question and look for the Edit pen icon. It will be just above the text window on the right side after Raw - Blame - History buttons and before the Trash can. When you click on the Edit pen icon, you may see a message that reads: 
+     > You’re editing a file in a project you don’t have write access to. We’ve created a fork of this project for you to commit your proposed changes to. Submitting a change to this file will write it to a new branch in your fork, so you can send a pull request.
+3. After making the appropriate edits, add a message and description at the bottom of the page, near the Propose File Change dialog. In the first box, it is helpful to include the file name and a brief description such as:   
+     `(tlg0012.tlg001.perseus-grc2.xml) missing line numbers`  
+     In the second box, you may add more information such as:  
+     `Line numbers 5.156 and 7.234 were added`
+4. Following the proposed changes, you will be taken to a Comparing changes window that permits you to see the file before and after your edits. If the edits read as you like, you may proceed to Open a Pull Request.
+5. We will review and comment on your Pull Request as soon as possible. Thanks for submitting it!
+
+
+
+**Long version**  
 1. Search open issues for your work. There may be work in progress related to your correction.
 2. If an existing issue has not been found, create an issue in the repo using a descriptive name:  
     `(file name) description`  
