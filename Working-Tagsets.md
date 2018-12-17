@@ -12,4 +12,4 @@ Based on Demosthenes (tlg0014); Lysias (tlg0540); Plato (tlg0059); Xenophon (tlg
 * [Drama Tagset](https://docs.google.com/spreadsheets/d/1bmhqfSONTWWwAya3WBAx2QDqL01mVH4VoU0Inhowphg/edit?usp=sharing)    
 Based on Sophocles (tlg0011); Aeschylus (tlg0085)
 
-Please ccreate an issue in either [canonical-greekLit](https://github.com/PerseusDL/canonical-greekLit/issues) or [canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit/issues) with further questions.
+Please create an issue in either [canonical-greekLit](https://github.com/PerseusDL/canonical-greekLit/issues) or [canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit/issues) with further questions.
