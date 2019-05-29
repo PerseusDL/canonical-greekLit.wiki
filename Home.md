@@ -21,7 +21,7 @@ While the majority of the [Perseus Greek and Roman Collection](http://www.perseu
 
 One of the major changes between the Perseus 4.0 files and files found here is that **all files have been renamed with a unique URN**. Many of these URNs will be visible in Perseus 4.0 in the right hand sidebar "Stable Identifiers" panel while reading a text. Others may be found via the [Perseus Catalog](http://catalog.perseus.org). Please [contact us](https://github.com/PerseusDL/canonical-greekLit/wiki/Contact-us!) if you are having trouble locating any data.
 
-For instance, a Perseus 4.0 work was represented with a ten digit acquisition number (e.g. 2008.01.0593). The same work will be found in the data directory via a URN urn:cts:greekLit:tlg0385.tlg001.perseus-grc1 (or grc2, grc3, etc.) here https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0385/tlg001
+For instance, a Perseus 4.0 work was represented with a ten digit acquisition number (e.g. 2008.01.0593). The same work will be found in the data directory via a URN tlg0385.tlg001.perseus-grc1 (or grc2, grc3, etc.) here https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0385/tlg001
 
 If you are having trouble locating a particular work, first, check all of the [public PerseusDL repositories](https://github.com/PerseusDL?utf8=✓&q=&type=public&language=) for the work. Primary source materials are grouped as "canonical" followed by the main primary source language (canonical-greekLit, canonical-latinLit, etc.). 
 
